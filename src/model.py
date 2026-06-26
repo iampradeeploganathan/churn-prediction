@@ -132,7 +132,7 @@ def main():
     print("Running pipeline...\n")
 
     # Load
-    df = load_data("C:/Users/hoher/Documents/PROJECTS/Churn Prediction(Recall)/data/Telco_customer_churn.xlsx")
+    df = load_data("C:/Users/hoher/Documents/PROJECTS/Churn Prediction/data/Telco_customer_churn.xlsx")
 
     # Preprocess
     df = preprocess(df)
